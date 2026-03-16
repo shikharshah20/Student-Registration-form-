@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration Form</title>
+
+<style>
+body{
+font-family: Arial;
+background-color:white ;
+}
+
+.container{
+width:400px;
+margin:auto;
+margin-top:50px;
+background:neavy greenyellow;
+padding:20px;
+border-radius:10px;
+box-shadow:0 0 10px white;
+}
+
+h2{
+text-align:center;
+}
+
+input,select{
+width:100%;
+padding:8px;
+margin:8px 0;
+}
+
+button{
+width:100%;
+padding:10px;
+background-color:green;
+color:white;
+border:none;
+font-size:16px;
+}
+
+button:hover{
+background-color:darkgreen;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Registration Form</h2>
+<h2>--------------------------</h2>
+
+<form>
+
+<label>Enrollment Number</label>
+<input type="text" placeholder="Enter Enrollment Number">
+
+<label>Student Name</label>
+<input type="text" placeholder="Enter Name">
+
+<label>Department</label>
+<input type="text" placeholder="Enter Department">
+
+<label>Email</label>
+<input type="email" placeholder="Enter Email">
+
+<label>Branch</label>
+<select>
+<option>Computer Engineering</option>
+<option>Information Technology</option>
+<option>Mechanical Engineering</option>
+<option>Civil Engineering</option>
+<option>Mechatronics</option>
+</select>
+
+<label>Year</label>
+<select>
+<option>1st Year</option>
+<option>2nd Year</option>
+<option>3rd Year</option>
+<option>4th Year</option>
+</select>
+
+<tr>
+<td>Gender</td>
+<td>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+</td>
+</tr>
+
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
